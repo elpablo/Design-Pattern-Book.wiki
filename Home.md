@@ -13,3 +13,4 @@ You can buy the eBook at the following sores:
 * [iBooks Store]( https://itunes.apple.com/us/book/design-pattern/id1332866004?ls=1&mt=11 )
 * [Amazon Store]( https://www.amazon.it/dp/B078X3D6KH )
 
+![eBook cover](https://github.com/elpablo/Design-Pattern-Book/blob/master/Design_Pattern_thumbnail.jpg)
