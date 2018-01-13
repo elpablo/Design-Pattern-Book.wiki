@@ -17,6 +17,6 @@ I believe that those who start writing software or do not yet know the design pa
 
 ➔ [Amazon Store]( https://www.amazon.it/dp/B078X3D6KH )
 
-[![iBooks Store](https://cl.ly/2P2B2I423w1k/Get_it_on_iBooks_Badge_US_1114.svg)]( https://itunes.apple.com/us/book/design-pattern/id1332866004?ls=1&mt=11 )  or  Available for [![Kindle](https://cl.ly/3l2t2t2M2f15/Kindle_Logo_RGB_Badge.jpg)]( https://www.amazon.it/dp/B078X3D6KH )
+[![iBooks Store](https://cl.ly/2P2B2I423w1k/Get_it_on_iBooks_Badge_US_1114.svg)]( https://itunes.apple.com/us/book/design-pattern/id1332866004?ls=1&mt=11 )  or  Available on [![Kindle](https://cl.ly/3l2t2t2M2f15/Kindle_Logo_RGB_Badge.jpg)]( https://www.amazon.it/dp/B078X3D6KH )
 
 ![eBook cover](https://github.com/elpablo/Design-Pattern-Book/blob/master/Design_Pattern_thumbnail.jpg)
