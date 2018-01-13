@@ -7,11 +7,10 @@ This project is constantly evolving with improvements to the text and examples s
 
 I believe that those who start writing software or do not yet know the design patterns can take advantage of this eBook, designed just for them.
 
-**At present the book is only in Italian language**. The proceeds from the sales will be used to translate it into other languages ​​so that it is usable by the largest possible number of developers; newbies and more experienced.
+> **At present the eBook is only in Italian language**. The proceeds from the sales will be used to translate it into other languages ​​so that it is usable by the largest possible number of developers; newbies and more experienced.
 
-***
 
-**You can get the eBook by clicking on the links below**:
+## **You can get the eBook by clicking on the links below**:
 
 ➔ [iBooks Store]( https://itunes.apple.com/us/book/design-pattern/id1332866004?ls=1&mt=11 )
 
